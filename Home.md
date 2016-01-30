@@ -1,4 +1,5 @@
 # 3rd Party Library
+[TOC]
 ## Bring in a new 3rd party library
 - Write down the library in pip-requirements.txt.
 - Run the following test to ensure correct import order
